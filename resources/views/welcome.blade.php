@@ -22,7 +22,7 @@
         <h2 class="h3 fw-bold mb-4">{{ __("Today's Menu") }}</h2>
         <div class="row g-4">
             @foreach ($pizzas as $pizza)
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4">
                     <x-pizza-card :pizza="$pizza" :interactive="false" />
                 </div>
             @endforeach

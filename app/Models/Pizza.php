@@ -9,7 +9,7 @@ class Pizza extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['name', 'description', 'price'];
+    protected $fillable = ['name', 'description', 'price', 'image'];
 
     public function orders()
     {
